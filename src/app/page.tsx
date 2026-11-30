@@ -66,7 +66,7 @@ export default async function Home() {
       <section id="contact" className="scroll-mt-24 pt-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <CallToAction apps={apps} />
-          <div className="pt-16 sm:pt-20">
+          <div id="get-in-touch" className="scroll-mt-24 pt-16 sm:pt-20">
             <ContactForm />
           </div>
         </div>

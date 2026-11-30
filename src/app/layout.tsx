@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollProgress from "@/components/ScrollProgress";
 import BackToTop from "@/components/BackToTop";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import Intro from "@/components/Intro";
 
 const bricolage = Bricolage_Grotesque({
@@ -60,6 +61,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <Header />
           <main className="overflow-x-clip">{children}</main>
           <Footer />
+          <WhatsAppButton />
           <BackToTop />
         </Providers>
       </body>

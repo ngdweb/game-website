@@ -26,15 +26,22 @@ export default function Footer() {
           <p className="font-display font-bold">Find us</p>
           <ul className="mt-3 space-y-2 text-ink-soft">
             <li>
-              <a  href={SITE.developerUrl} target="_blank" rel="noopener noreferrer">
-                Google Play developer page
+              <a  href={SITE.developerUrl} target="_blank" rel="noopener noreferrer" className="hover:text-coral">
+                Google Play
               </a>
             </li>
             <li>
-              <a href={`tel:${SITE.phoneHref}`} className="hover:text-coral">{SITE.phone}</a>
+              <a
+                href={`https://wa.me/${SITE.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-coral"
+              >
+                {SITE.phone}
+              </a>
             </li>
             <li>
-              <Link href="/#contact" className="hover:text-coral">Contact us</Link>
+              <Link href="/#get-in-touch" className="hover:text-coral">Contact us</Link>
             </li>
             {SITE.email && (
               <li>
@@ -58,9 +65,8 @@ export default function Footer() {
         </motion.p>
       </div>
 
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 border-t border-line px-5 py-6 text-sm text-muted sm:flex-row sm:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-4 border-t border-line px-5 py-6 text-sm text-muted sm:flex-row sm:px-8">
         <p>© {year} {SITE.name}. All rights reserved.</p>
-        <p className="text-xs">Google Play and the Google Play logo are trademarks of Google LLC.</p>
       </div>
     </footer>
   );
