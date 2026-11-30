@@ -12,7 +12,7 @@ const NAV = [
   { href: "/#games", label: "Games" },
   { href: "/#studio", label: "Studio" },
   { href: "/#process", label: "How we build" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/#get-in-touch", label: "Contact" },
 ];
 
 export default function Header() {

@@ -36,7 +36,7 @@ export default function Intro() {
               animate={{ scale: 1, opacity: 1, rotate: 0 }}
               transition={{ type: "spring", stiffness: 220, damping: 16 }}
             >
-              <LogoMark size={160} className="drop-shadow-xl" />
+              <LogoMark size={160} />
             </motion.div>
             <motion.div
               className="h-1 w-40 origin-left rounded-full bg-gradient-to-r from-coral via-sun to-mint"
